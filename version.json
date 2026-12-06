@@ -1,6 +1,6 @@
 {
- "versionCode": 1,
- "versionName": "1.0",
- "apkUrl": "https://github.com/MatanAsaf/havruta/releases/latest/download/Havruta-1.0.apk",
- "notes": ""
+ "versionCode": 2,
+ "versionName": "1.1",
+ "apkUrl": "https://github.com/MatanAsaf/havruta/releases/latest/download/Havruta-1.1.apk",
+ "notes": "מה חדש בגרסה 1.1:\n• תורה מסודרת לפי חומשים ופרשות, ופירוש רש\"י מוצג מתחת לכל פסוק\n• תלמוד בבלי ותלמוד ירושלמי בנפרד, מחולקים לפי ששת סדרי המשנה\n• נוספו: רשב\"א על הש\"ס, פירושי שקלים ותמיד\n• נוספו לשולחן ערוך: טור (כל ארבעת החלקים) ומשנה ברורה\n• בשינוי תיקיית הסיכומים – אפשרות להעביר את הסיכומים הקיימים"
 }
